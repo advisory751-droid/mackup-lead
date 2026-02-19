@@ -2,7 +2,7 @@ document.getElementById('bookingForm').addEventListener('submit', function(e) {
     e.preventDefault();
 
     // Configuration - PUT YOUR NUMBER HERE
-    const phoneNumber = "1234567890"; 
+    const phoneNumber = "7888530462"; 
 
     // Get Form Values
     const occasion = document.getElementById('occasion').value;
