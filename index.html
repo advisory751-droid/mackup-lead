@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowUp | Professional Makeup Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="hero">
+        <h1>GlowUp Artistry</h1>
+        <p>Book your professional makeup session in seconds.</p>
+    </section>
+
+    <div class="container">
+        <form id="bookingForm">
+            <label>Occasion</label>
+            <select id="occasion" required>
+                <option value="Wedding">Wedding</option>
+                <option value="Party">Party</option>
+                <option value="Date Night">Date Night</option>
+                <option value="Family Function">Family Function</option>
+            </select>
+
+            <label>Makeup Type</label>
+            <select id="makeupType" required>
+                <option value="HD Makeup">HD Makeup</option>
+                <option value="Airbrush Makeup">Airbrush Makeup</option>
+                <option value="Natural/Nude Look">Natural/Nude Look</option>
+                <option value="Editorial/Glam">Editorial/Glam</option>
+            </select>
+
+            <label>Package Tier</label>
+            <select id="price" required>
+                <option value="$50">Basic Refresh - $50</option>
+                <option value="$120">Standard Glam - $120</option>
+                <option value="$250">Premium Bridal - $250</option>
+                <option value="$400">Celebrity Full Package - $400</option>
+            </select>
+
+            <label>Location</label>
+            <select id="location" required>
+                <option value="Studio (Downtown)">Studio (Downtown)</option>
+                <option value="At Your Home">At Your Home</option>
+                <option value="Hotel/Venue">Hotel/Venue</option>
+            </select>
+
+            <button type="submit" class="whatsapp-btn">Book via WhatsApp</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
